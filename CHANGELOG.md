@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/),
 
 ## [Unreleased]
 
+### Added
+
+- Added mirrored STL generation (`bottom_case_pcb_mirrored.stl`, `bottom_case_switch_mirrored.stl`, and `bottom_case_deep_mirrored.stl`) for the opposite keyboard half via `scripts/mirror_cases.js` and `npm run process_stls`.
+
 ## [0.6.0] - 2026-11-27
 
 ### Changed

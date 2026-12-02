@@ -60,9 +60,9 @@ Firmware can be compiled via the [Firmware][firmware] accompanying repo.
 
 Case STLs:
 
-- [Bottom Case PCB](cases/bottom_case_pcb.stl) 3d Printable case with walls that sit flush with the top of the PCB
-- [Bottom Case Switch](cases/bottom_case_switch.stl) 3D Printable case that sits flush with the top of the switchplate
-- [Deep Bottom Case](cases/bottom_case_deep.stl) Deep bottom case to accommodate larger batteries for longer lifetime
+- [Bottom Case PCB](cases/bottom_case_pcb.stl) ([Mirrored](cases/bottom_case_pcb_mirrored.stl)) 3d Printable case with walls that sit flush with the top of the PCB
+- [Bottom Case Switch](cases/bottom_case_switch.stl) ([Mirrored](cases/bottom_case_switch_mirrored.stl)) 3D Printable case that sits flush with the top of the switchplate
+- [Deep Bottom Case](cases/bottom_case_deep.stl) ([Mirrored](cases/bottom_case_deep_mirrored.stl)) Deep bottom case to accommodate larger batteries for longer lifetime
 
 Plates:
 
